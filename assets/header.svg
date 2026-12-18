@@ -1,24 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Nox Fortes (badjuice)">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-label="Nox Fortes (badjuice)">
 <title>Nox Fortes (badjuice)</title>
 <style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}</style>
-<rect x="0.5" y="0.5" width="899" height="219" rx="16" fill="#eeebe2" stroke="#d3cfc1"/>
+<rect x="0.5" y="0.5" width="899" height="243" rx="16" fill="#eeebe2" stroke="#d3cfc1"/>
 <circle cx="56" cy="58" r="6" fill="#7fa480"/>
 <text x="74" y="64" font-size="15" letter-spacing="1.5" fill="#99947f">HI, I'M</text>
 <text x="46" y="106" font-size="40" font-weight="700" letter-spacing="-0.5" fill="#080909">Nox Fortes</text>
 <text x="48" y="138" font-size="16" fill="#3b3a33"><tspan fill="#7fa480" font-weight="600">@badjuice</tspan><tspan fill="#99947f">  ·  </tspan>I bring things to life through code...</text>
-<rect x="48" y="160" width="50.2" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
-<circle cx="63" cy="174" r="4.5" fill="#178600"/>
-<text x="73" y="178.5" font-size="13" fill="#3b3a33">C#</text>
-<rect x="106.2" y="160" width="107" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
-<circle cx="121.2" cy="174" r="4.5" fill="#4f8fd8"/>
-<text x="131.2" y="178.5" font-size="13" fill="#3b3a33">PowerShell</text>
-<rect x="221.2" y="160" width="107" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
-<circle cx="236.2" cy="174" r="4.5" fill="#3178c6"/>
-<text x="246.2" y="178.5" font-size="13" fill="#3b3a33">TypeScript</text>
-<rect x="336.2" y="160" width="107" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
-<circle cx="351.2" cy="174" r="4.5" fill="#f1e05a"/>
-<text x="361.2" y="178.5" font-size="13" fill="#3b3a33">JavaScript</text>
-<rect x="451.2" y="160" width="78.6" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
-<circle cx="466.2" cy="174" r="4.5" fill="#3572a5"/>
-<text x="476.2" y="178.5" font-size="13" fill="#3b3a33">Python</text>
+<text x="48" y="163" font-size="15" fill="#3b3a33">Mostly small tools for problems I keep running into, and lately a card game you can play in the browser.</text>
+<rect x="48" y="186" width="50.2" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
+<circle cx="63" cy="200" r="4.5" fill="#178600"/>
+<text x="73" y="204.5" font-size="13" fill="#3b3a33">C#</text>
+<rect x="106.2" y="186" width="107" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
+<circle cx="121.2" cy="200" r="4.5" fill="#3178c6"/>
+<text x="131.2" y="204.5" font-size="13" fill="#3b3a33">TypeScript</text>
+<rect x="221.2" y="186" width="107" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
+<circle cx="236.2" cy="200" r="4.5" fill="#f1e05a"/>
+<text x="246.2" y="204.5" font-size="13" fill="#3b3a33">JavaScript</text>
+<rect x="336.2" y="186" width="107" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
+<circle cx="351.2" cy="200" r="4.5" fill="#4f8fd8"/>
+<text x="361.2" y="204.5" font-size="13" fill="#3b3a33">PowerShell</text>
+<rect x="451.2" y="186" width="78.6" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
+<circle cx="466.2" cy="200" r="4.5" fill="#3572a5"/>
+<text x="476.2" y="204.5" font-size="13" fill="#3b3a33">Python</text>
+<rect x="537.8" y="186" width="78.6" height="28" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
+<circle cx="552.8" cy="200" r="4.5" fill="#a97bff"/>
+<text x="562.8" y="204.5" font-size="13" fill="#3b3a33">Kotlin</text>
 </svg>
