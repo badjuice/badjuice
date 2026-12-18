@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="212" viewBox="0 0 440 212" role="img" aria-label="fsck_you: Make your Linux system faster with this program!">
 <title>fsck_you: Make your Linux system faster with this program!</title>
 <style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}</style>
-<rect x="0.5" y="0.5" width="439" height="211" rx="14" fill="#f7f5ef" stroke="#d3cfc1"/>
+<rect x="0.5" y="0.5" width="439" height="211" rx="14" fill="#fbf8fd" stroke="#ddd0ea"/>
 <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAACP0lEQVR42u3csU7DMBRA0QZlaEYkJv6PmQn6DYWpc/+PCYkx3coAG3FFojix884ZaUGVy5WlJ8e7HQAAAAAAAAAAAAAAAAB1aFIv7LvuannYikvfD/6v31kaIhMAAgABgAAglnbsL5zeX60axXp+ebMDgABAACAAEAAMaS0B/5GarqSmgrnfbwcAAYAAQAAgABAACAAEAAIAAYAA4I/R9wJ5IoySpc4UuRcIBAACAAGAAAjP7dCEYAoEAgABgABAAAjAEiAAEAAIAAQAAoAAwt0O/fX54Vu/4f7h0Q4AAgABgABAALBFm30izLRnXrVPhzwRBgIAAYAAQAAIwBIgABAACAAEAAKAAFpL8GOusy65zyDV8jntACAAEAAIAAQAAgABgABAACAAEAAIAAQAAgABgABAACAAEAAIAAQAAgABwCTuBfpV2n0+qc/jPh87AAgABAACAAHAJJudAqWmLqYo09bNDgACAAGAAEAAUDlngRZi+mQHAAGAAEAAIABYVZN6Yd91V8tT//Qm2tmelEvfN3YAEAAIAAQAAiA0Z4EmGvvEWe73YwcAAYAAQAAgABAACAAEAAIAAYAACC/7WaDD+TD48+PT0epjBwABgABAACAAWMpq9wKZDrEk9wKBAEAAIAAQAOEVdzu06RA5mAKBAEAAIAAQAOGtdju0aQ92ABAACAAEAAKABVV/L1Dq78/FVMoOAAIAAYAAQACwCcU9EQY5eCIMBAACAAGAAAAAAAAAAAAAAAAAAACASnwDD8toyRgOiywAAAAASUVORK5CYII=" x="22" y="18" width="64" height="64" image-rendering="pixelated" style="image-rendering:pixelated"/>
-<text x="100" y="57" font-size="19" font-weight="700" fill="#080909">fsck_you</text>
-<text x="416" y="36" font-size="15" text-anchor="end" fill="#99947f">↗</text>
-<text x="24" y="112" font-size="14" fill="#3b3a33">Make your Linux system faster with this program!</text>
-<text x="24" y="190" font-size="13" fill="#99947f">★ 0</text>
-<text x="70" y="190" font-size="13" fill="#99947f">updated Jan 2017</text>
+<text x="100" y="57" font-size="19" font-weight="700" fill="#6b3fa0">fsck_you</text>
+<text x="416" y="36" font-size="15" text-anchor="end" fill="#76638a">↗</text>
+<text x="24" y="112" font-size="14" fill="#3f2d52">Make your Linux system faster with this program!</text>
+<text x="24" y="190" font-size="13" fill="#76638a">★ 0</text>
+<text x="70" y="190" font-size="13" fill="#76638a">updated Jan 2017</text>
 </svg>
